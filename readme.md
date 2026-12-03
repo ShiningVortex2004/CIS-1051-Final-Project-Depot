@@ -1,6 +1,6 @@
-# Project Title
+# Talking Liners
 
-A brief, one-to-two-sentence description of what your project does and why it exists.
+A submod for Monika After Story that allows Monika to talk about various ocean liners throughout history.
 
 
 ## Features
@@ -18,7 +18,7 @@ A brief, one-to-two-sentence description of what your project does and why it ex
 Follow these steps to set up the project locally.
 
 ### Prerequisites
-This submod requires
+This submod requires the base Monika After Story mod to be installed
 
 ### Installation
 1. Clone the repository:
@@ -44,23 +44,3 @@ Provide examples, screenshots, or code snippets showing how to run and use the p
 ```bash
 npm start
 ```
-
-## Roadmap
-- [x] Initial release
-- [ ] Add dark mode support
-- [ ] Improve API documentation
-
-## Contributing
-Contributions are welcome! Please follow these steps:
-1. Fork the project.
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the branch (`git push origin feature/AmazingFeature`).
-5. Open a Pull Request.
-
-## License
-Distributed under the MIT License. See `LICENSE` for more information.
-
-## Contact
-Your Name – [@your_handle](https://twitter.com) – email@example.com  
-Project Link: [https://github.com](https://github.com)
