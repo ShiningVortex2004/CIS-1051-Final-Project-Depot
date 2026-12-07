@@ -19,7 +19,7 @@ This submod requires the base Monika After Story mod to be installed, the depend
  
 2. Navigate to the 'game' directory in your DDLC folder and find the 'submods' folder. If you do not have one, create it.
    
-4. Copy or move the file to the 'submods' folder. You can add into its own directory within the folder for better organization
+4. Copy or move the file to the 'submods' folder. You can it add into its own directory within the folder for better organization.
    
 6. Launch the game.
 
